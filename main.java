@@ -11,7 +11,7 @@ class Vehicle {
     }
 }
 
-// Single inheritance
+// Single inheritance,
 // FuelCar class extending from Vehicle class
 // Derived class (Child)
 class FuelCar extends Vehicle {
